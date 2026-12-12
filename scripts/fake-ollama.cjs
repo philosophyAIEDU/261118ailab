@@ -30,7 +30,7 @@ http.createServer((req, res) => {
     // 가짜 Gemini API (개발 빌드에서 PRH_GEMINI_BASE_URL로 연결)
     if (req.url.startsWith('/v1beta/')) {
       const key = req.headers['x-goog-api-key'] || '';
-      if (!String(key).startsWith('AIza') || String(key).includes('bad')) return send({ error: { code: 400, message: 'API key not valid.', details: [{ reason: 'API_KEY_INVALID' }] } }, 400);
+      if (!/^(AIza|AQ\.)/.test(String(key)) || String(key).includes('bad')) return send({ error: { code: 400, message: 'API key not valid.', details: [{ reason: 'API_KEY_INVALID' }] } }, 400);
       if (req.method === 'GET') return send({ models: [{ name: 'models/gemini-3.8-flash' }, { name: 'models/gemini-3.5-flash-lite' }] });
       const user = body.contents[0].parts[0].text;
       const a = firstSentence(user, 'S1');

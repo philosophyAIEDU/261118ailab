@@ -326,6 +326,15 @@ mod tests {
     }
 
     #[test]
+    fn accepts_new_aq_key_format() {
+        // Google AI Studio가 새로 발급하는 키는 "AQ.Ab"로 시작한다 (예전 키는 "AIza")
+        let k = "AQ.Ab8RN6LTEST-KEY_abcdefghijklmnop0123456789";
+        assert_eq!(validate_key_format(k).unwrap(), k);
+        assert!(Gemini::new(k).is_ok());
+        assert_eq!(mask_key(k), "AQ.A…6789");
+    }
+
+    #[test]
     fn masking() {
         assert_eq!(mask_key("AIzaSyTESTKEY_1234567890abcd"), "AIza…abcd");
         assert!(!mask_key("AIzaSyTESTKEY_1234567890abcd").contains("TESTKEY"));

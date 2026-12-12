@@ -228,7 +228,7 @@ export function ProviderSection({ settings, gemini, onChanged, localReady }: { s
                   </p>
                 )}
                 <div className="mt-2 flex gap-2">
-                  <input type="password" autoComplete="off" spellCheck={false} className={inputCls} placeholder={gemini.key_stored ? '새 키로 바꾸려면 붙여 넣기' : 'AIza로 시작하는 API 키 붙여 넣기'} value={keyInput} onChange={(e) => setKeyInput(e.target.value)} />
+                  <input type="password" autoComplete="off" spellCheck={false} className={inputCls} placeholder={gemini.key_stored ? '새 키로 바꾸려면 붙여 넣기' : 'AQ.Ab 또는 AIza로 시작하는 API 키 붙여 넣기'} value={keyInput} onChange={(e) => setKeyInput(e.target.value)} />
                   <Button kind="primary" className="shrink-0 whitespace-nowrap" disabled={busy || keyInput.trim().length < 20} onClick={saveKey}>{busy ? '확인 중…' : '확인 후 저장'}</Button>
                 </div>
                 {avail && <p className="mt-2 text-xs">{avail.map((a) => <span key={a.id} className="mr-3">{geminiName(a.id)}: {a.available ? <b className="text-teal">사용 가능</b> : <b className="text-danger">이 키로 사용 불가</b>}</span>)}</p>}
