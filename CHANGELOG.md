@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.1.1] — 2026-12-12
+### 수정
+- Gemini API 키 입력칸 안내: 새 형식(`AQ.Ab…`) 키도 등록할 수 있음을 표시 (예전 `AIza…` 키도 계속 사용 가능)
+
 ## [0.1.0] — 2026-11-19
 ### 추가 (미리보기 이후)
 - 답변 생성 AI 선택: 로컬 AI(Ollama) 또는 Gemini API(gemini-3.5-flash-lite / gemini-3.8-flash)

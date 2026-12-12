@@ -3307,7 +3307,7 @@ dependencies = [
 
 [[package]]
 name = "philosophy-research-hub"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "keyring",
  "prh-core",
@@ -3458,7 +3458,7 @@ checksum = "925383efa346730478fb4838dbe9137d2a47675ad789c546d150a6e1dd4ab31c"
 
 [[package]]
 name = "prh-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "argon2",
  "chacha20poly1305",

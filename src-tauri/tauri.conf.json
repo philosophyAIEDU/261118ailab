@@ -2,7 +2,7 @@
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "교수님만의 AI 연구실",
   "mainBinaryName": "philosophy-research-hub",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "identifier": "kr.philosophy-ai.research-hub",
   "build": {
     "beforeDevCommand": "npm run dev",
